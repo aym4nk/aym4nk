@@ -1,16 +1,31 @@
-## Hi there 👋
+<div align="center">
+  <img src="./profile-banner.png" alt="Abstract violet and mint banner" width="100%">
+  <h1>Hi, I'm Ayman Khribech 👋</h1>
+  <p><strong>Full-Stack Developer</strong><br>PHP · Symfony · JavaScript · Python</p>
+</div>
 
-<!--
-**aym4nk/aym4nk** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+## 👨‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I'm a full-stack developer building web applications and growing my skills through hands-on projects. My GitHub work spans PHP and Symfony, Laravel and Blade, JavaScript, and Python.
+
+## 🧰 Technologies
+
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=222222)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![CSS](https://img.shields.io/badge/CSS-663399?style=flat-square&logo=css&logoColor=white)
+
+## 📌 Selected Projects
+
+- [Cinema Project](https://github.com/aym4nk/cinema-project-SYMFONY) — PHP · Symfony
+- [Reservation Project](https://github.com/aym4nk/python_prjct_reser) — Python
+- [gst_eve](https://github.com/aym4nk/gst_eve) — Laravel · Blade
+
+## 🤝 Connect With Me
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayman-khribech-258b8539a/)
+
