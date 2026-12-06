@@ -1,6 +1,6 @@
 <div align="center">
   <img src="./profile-banner.png" alt="Abstract violet and mint banner" width="100%">
-  <h1>Hi, I'm Ayman Khribech 👋</h1>
+  <h1>Hi, I'm Ayman Khribech </h1>
   <p><strong>Full-Stack Developer</strong><br>PHP · Symfony · JavaScript · Python</p>
 </div>
 
