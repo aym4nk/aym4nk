@@ -8,9 +8,17 @@
 
 ## 👨‍💻 About Me
 
-I'm a full-stack developer building web applications and growing my skills through hands-on projects. My GitHub work spans PHP and Symfony, Laravel and Blade, JavaScript, and Python.
+I'm a student at the École Marocaine des Sciences de l’Ingénieur (EMSI), based in Casablanca, Morocco. I build web applications and continue developing my full-stack skills through hands-on projects.
 
-## 🧰 Technologies
+## 🎓 Education
+
+- Student at the École Marocaine des Sciences de l’Ingénieur (EMSI)
+
+## 🧰 Skills & Technologies
+
+**Programming languages:** PHP · JavaScript · Python  
+**Frameworks and templating:** Symfony · Laravel · Blade  
+**Web styling:** CSS
 
 ![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
 ![Symfony](https://img.shields.io/badge/Symfony-000000?style=flat-square&logo=symfony&logoColor=white)
@@ -28,4 +36,3 @@ I'm a full-stack developer building web applications and growing my skills throu
 ## 🤝 Connect With Me
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ayman-khribech-258b8539a/)
-
